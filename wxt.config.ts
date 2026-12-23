@@ -1,4 +1,4 @@
-import { defineConfig } from 'wxt';
+import { defineConfig } from "wxt";
 
 // See https://wxt.dev/api/config.html
 export default defineConfig({
@@ -23,11 +23,11 @@ export default defineConfig({
     };
   },
   webExt: {
-		startUrls: [
-      'https://i18n.docs.astro.build/',
-      'https://i18n.starlight.astro.build/',
-      'https://i18n.docs.studiocms.dev/',
-      'https://mutanuq.netlify.app/lunaria/'
-		],
-	},
+    startUrls: [
+      "https://i18n.docs.astro.build/",
+      "https://i18n.starlight.astro.build/",
+      "https://i18n.docs.studiocms.dev/",
+      "https://mutanuq.netlify.app/lunaria/",
+    ],
+  },
 });
