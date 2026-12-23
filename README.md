@@ -31,3 +31,9 @@ The following package.json scripts are available for your convenience:
 | `dev` | Launch a Chrome instance with the extension installed and hot reloading enabled. Use `dev:firefox` to launch a Firefox instance instead. |
 | `build` | Build the Chrome extension to `dist/`. Use `build:firefox` to build the Firefox version instead. |
 | `zip` | Build and zip the Chrome extension. Use `zip:firefox` to build and zip the Firefox version instead. |
+
+## License
+
+Licensed under the MIT license, Copyright © trueberryless.
+
+See [LICENSE](https://github.com/trueberryless/lunaria-diff-extension/blob/main/LICENSE) for more information.
