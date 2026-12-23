@@ -29,9 +29,6 @@ export default defineContentScript({
             repo
           )}&file=${encodeURIComponent(file)}&since=${encodeURIComponent(since)}`;
 
-          // Create ", " separator (plain text)
-          const separator = document.createTextNode(", ");
-
           // Create the new link
           const newLink = document.createElement("a");
           newLink.href = diffUrl;
