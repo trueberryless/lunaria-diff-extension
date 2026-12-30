@@ -6,15 +6,19 @@ export default defineConfig({
     const defaults = {
       name: "Lunaria Diff Viewer",
       description: "Adds diff viewer links to Lunaria dashboards.",
+      action: {},
     };
 
+    const optionalHosts = ["*://*/*"];
+
     const mv3 = {
-      permissions: [],
-      host_permissions: ["*://*/*"],
+      permissions: ["scripting", "storage"],
+      optional_host_permissions: optionalHosts,
     };
 
     const mv2 = {
-      permissions: ["*://*/*"],
+      permissions: ["scripting", "storage"],
+      optional_permissions: optionalHosts,
     };
 
     return {

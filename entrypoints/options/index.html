@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="manifest.open_in_tab" content="true" />
+    <title>Lunaria Diff Viewer</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: system-ui, sans-serif;
+      }
+
+      body {
+        max-width: 36rem;
+        margin: 2rem auto;
+        padding: 0 1rem;
+      }
+
+      form,
+      li {
+        display: flex;
+        gap: 0.5rem;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      input {
+        flex: 1;
+      }
+
+      ul {
+        padding: 0;
+      }
+
+      li {
+        margin-block: 0.5rem;
+        overflow-wrap: anywhere;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Your dashboards</h1>
+    <p>
+      Well-known Lunaria dashboards work right away. Add the address of any
+      other dashboard here, then reload it.
+    </p>
+    <form>
+      <input
+        type="url"
+        aria-label="Dashboard address"
+        placeholder="https://example.com/lunaria/"
+        pattern="https?://.+"
+        required
+      />
+      <button>Add</button>
+    </form>
+    <ul></ul>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

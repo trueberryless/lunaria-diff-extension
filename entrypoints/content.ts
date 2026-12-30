@@ -1,5 +1,7 @@
+import { KNOWN_DASHBOARDS } from "@/utils/dashboards";
+
 export default defineContentScript({
-  matches: ["*://*/*"],
+  matches: KNOWN_DASHBOARDS,
 
   main() {
     function addDiffLinks() {
