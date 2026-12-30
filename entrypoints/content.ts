@@ -20,8 +20,19 @@ export default defineContentScript({
           const parts = url.pathname.split("/");
           const repo = `${parts[1]}/${parts[2]}`;
 
+          // Branch names may contain slashes, which only "new file" links delimit.
+          const createLink = document.querySelector<HTMLAnchorElement>(
+            `a[href^="https://github.com/${repo}/new/"]`
+          );
+          const branchLength = createLink
+            ? new URL(createLink.href).pathname.split("/").length - 4
+            : 1;
+
           // file = everything after /commits/<branch>/
-          const file = parts.slice(5).join("/");
+          const file = parts
+            .slice(4 + branchLength)
+            .map(decodeURIComponent)
+            .join("/");
 
           // since = YYYY-MM-DD (strip time)
           const sinceFull = url.searchParams.get("since") ?? "";
