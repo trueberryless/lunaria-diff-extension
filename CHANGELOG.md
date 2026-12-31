@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/trueberryless/lunaria-diff-extension/compare/v0.2.1...v0.3.0) (2026-12-31)
+
+
+### Features
+
+* limit access to lunaria dashboards ([#20](https://github.com/trueberryless/lunaria-diff-extension/issues/20)) ([545f930](https://github.com/trueberryless/lunaria-diff-extension/commit/545f930e78eeb1f86d77417ce304c680c3702bd9))
+
 ## [0.2.1](https://github.com/trueberryless/lunaria-diff-extension/compare/v0.2.0...v0.2.1) (2026-12-24)
 
 
